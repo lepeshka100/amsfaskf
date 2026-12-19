@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "spearslot",
+	"version": "${version}",
+	"name": "Spear Slot",
+	"description": "Applies spear attribute modifiers from a chosen inventory slot. Use /spearslot <0-40>.",
+	"authors": ["you"],
+	"license": "CC0-1.0",
+	"icon": "assets/spearslot/icon.png",
+	"environment": "server",
+	"entrypoints": { "main": ["com.example.spearslot.SpearSlotMod"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
